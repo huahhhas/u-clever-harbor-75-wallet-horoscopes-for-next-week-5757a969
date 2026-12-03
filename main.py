@@ -6,7 +6,7 @@ Stdlib only, deterministic, no network. Writes one line to /output/entry.txt.
 
 import os
 
-LINE = "Next week, gas fees eat your gains, your 3am chart-check finds nothing, and your dust stays dust."
+LINE = "Next week, gas fees eat your gains, your 3am chart-check finds only regret, and your dust stays dust."
 
 
 def main():
